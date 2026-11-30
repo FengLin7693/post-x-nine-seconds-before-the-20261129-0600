@@ -2,9 +2,9 @@
 
 $100 across 50 places. Deadline December 1, 2026 at 14:00 Beijing time (UTC+8). [Bounty](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600)
 
-The 9-second countdown preview shows fictional entries landing for a $100 prize pool and a leaderboard locking at 00:00. Final Commit is the last entry. The last frame reads “SUBMITTED — just in time.” The MP4 is 1280 × 720, H.264 at 30 fps.
+The 9-second countdown video shows fictional entries landing for a $100 prize pool and a leaderboard locking at 00:00. Final Commit is the last entry. The last frame reads “SUBMITTED — just in time.” The MP4 is 1280 × 720, H.264 at 30 fps.
 
-Before posting, add the official landscape referral end card from the [make.fun press pack](https://make.fun/press/manifest.json) and fill its field with Feng's personal referral code from [Referrals](https://make.fun/profile?tab=referrals). The preview requires that card before publication.
+Download `nine-seconds.mp4` from the repository root. The final 2.5 seconds overlay the official landscape referral card with Feng’s code `9br1bes9` and his referral link visible on screen. [make.fun press pack](https://make.fun/press/manifest.json)
 
 ## Phone posting
 
