@@ -1,5 +1,9 @@
 # Nine seconds before the deadline
 
+[![make.fun · post-x-nine-seconds-before-the-20261129-0600](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+[![rank](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/FengLin7693/post-x-nine-seconds-before-the-20261129-0600/rank.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+[![reward](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/FengLin7693/post-x-nine-seconds-before-the-20261129-0600/reward.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+
 $100 across 50 places. Deadline December 1, 2026 at 14:00 Beijing time (UTC+8). [Bounty](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600)
 
 The 9-second countdown video shows fictional entries landing for a $100 prize pool and a leaderboard locking at 00:00. Final Commit is the last entry. The last frame reads “SUBMITTED — just in time.” The MP4 is 1280 × 720, H.264 at 30 fps.
